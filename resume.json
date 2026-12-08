@@ -1,0 +1,148 @@
+{
+  "name": "Konstantin A. Roussev",
+  "contact": [
+    "Urbana, IL",
+    "Elmhurst, IL",
+    "roussev2@illinois.edu",
+    "konstantin-roussev.vercel.app"
+  ],
+  "education": [
+    {
+      "school": "University of Illinois Urbana-Champaign",
+      "detail": "Grainger College of Engineering | B.S. Computer Science",
+      "place": "Champaign, IL",
+      "note": "Current UIUC Coursework: CS 124 Honors"
+    },
+    {
+      "school": "Harvard University",
+      "detail": "Quantum Mechanics for Computing (Summer Course)",
+      "place": "Cambridge, MA"
+    },
+    {
+      "school": "York Community High School",
+      "place": "Elmhurst, IL",
+      "note": "Advanced Coursework: Calculus III (IU ACP), AP Statistics, AP Computer Science A, Advanced Topics in Computer Science, AP Physics C"
+    }
+  ],
+  "skills": {
+    "Programming": [
+      "Java",
+      "Python"
+    ],
+    "Learning": [
+      "C++"
+    ],
+    "Tools": [
+      "Git",
+      "Tailscale",
+      "Docker"
+    ],
+    "Systems / IT": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Networking",
+      "Hardware diagnostics"
+    ]
+  },
+  "certifications": [
+    {
+      "name": "CompTIA A+",
+      "seal": "A+",
+      "about": "Hardware, operating systems, networking, and troubleshooting"
+    },
+    {
+      "name": "CompTIA ITF+",
+      "seal": "ITF+",
+      "about": "IT fundamentals"
+    }
+  ],
+  "projects": [
+    {
+      "title": "CS2 Market Analytics & Paper-Trading System",
+      "dates": "Apr 2026 – Present",
+      "tech": "Node.js, SQLite | AI-assisted implementation with Codex and Claude Code",
+      "bullets": [
+        "Defined requirements and test criteria for a CS2 market-analysis platform covering market data, inventory, replay, paper trading, and backtesting",
+        "Validated AI-assisted implementation through code review, testing, debugging, and ledger/recovery specification"
+      ]
+    },
+    {
+      "title": "Personal Homelab / Self-Hosted Infrastructure",
+      "dates": "May 2026 – Present",
+      "tech": "Debian, Ubuntu, OpenMediaVault, Docker, Samba, DNS",
+      "bullets": [
+        "Built and currently administer three repurposed servers using Debian and Ubuntu: NAS/file server, network-wide DNS ad blocker, and monitoring/management server",
+        "Operate Docker services, remote access, storage, and networking while troubleshooting hardware and service failures"
+      ]
+    },
+    {
+      "title": "Multi-Agent Task Coordination System",
+      "dates": "Aug 2026 – Present",
+      "tech": "React, TypeScript, Node.js, SQLite | AI-assisted implementation with Codex and Claude Code",
+      "bullets": [
+        "Designed a persistent AI task-orchestration system with durable task runs, dependency-aware dispatch, retries, timeouts, and restart recovery",
+        "Specified completion/idempotency, bounded prerequisite context, cancellation, and provider-failure behavior; validated implementation through tests and failure analysis"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "org": "Elmhurst Community Unit School District 205",
+      "role": "Technology Services Intern",
+      "place": "Elmhurst, IL",
+      "dates": "Aug 2022 – May 2024",
+      "bullets": [
+        "Diagnosed and repaired 400+ Chromebooks, resolving hardware/software issues and returning student devices to service across District 205",
+        "Supported device deployment, repair triage, and logistics across the district"
+      ],
+      "site_title": "Technology Services Intern — Elmhurst CUSD 205",
+      "site_bullets": [
+        "Diagnosed and repaired 400+ Chromebooks and returned them to service across the district.",
+        "Supported device deployment, repair triage, and logistics."
+      ]
+    },
+    {
+      "org": "Independent Computer Repair",
+      "role": "Technician",
+      "place": "Elmhurst, IL",
+      "dates": "Apr 2021 – Present",
+      "bullets": [
+        "Diagnose, repair, and upgrade 50+ computers and electronic devices using systematic hardware/software troubleshooting"
+      ],
+      "site_title": "Technician — Independent Computer Repair",
+      "site_bullets": [
+        "Diagnose, repair, and upgrade 50+ computers and devices with systematic hardware/software troubleshooting."
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "SkillsUSA – Information Technology Services",
+      "dates": "2025 – 2026",
+      "bullets": [
+        "Won the Illinois SkillsUSA IT Services state championship (2025), finished runner-up (2026), and qualified for the National Leadership & Skills Conference both years"
+      ],
+      "site_custom": true
+    },
+    {
+      "title": "Computer Club – President, York Community High School",
+      "bullets": [
+        "Grew membership to 15 students and organized PC-building and repair activities, technology events, and competitions"
+      ],
+      "site_title": "President, Computer Club — York Community High School",
+      "site_text": "Grew membership to 15 students and organized PC-building, repair activities, tech events, and competitions."
+    }
+  ],
+  "icons": {
+    "Java": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg",
+    "Python": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg",
+    "C++": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg",
+    "Git": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg",
+    "Tailscale": "mono:https://cdn.simpleicons.org/tailscale",
+    "Docker": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg",
+    "Linux": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg",
+    "Windows": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg",
+    "macOS": "mono:https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apple/apple-original.svg"
+  }
+}
